@@ -1,0 +1,16 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import HooksApp from './HooksApp'
+import { TrafficLight } from './01-useState/TrafficLight'
+import { TrafficLightWithEffect } from './useEffect/TrafficLightWithEffect'
+import { TrafficLightWithEffectWithHook } from './useEffect/TrafficLightWithEffectWithHook'
+import { PokemonPage } from './03-examples/PokemonPage'
+import FocusScreen from './04-UseRef/FocusScreen'
+
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <FocusScreen />
+  </StrictMode>,
+)
